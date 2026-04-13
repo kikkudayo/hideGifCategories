@@ -4,11 +4,11 @@ A plugin for Vencord that hides GIF categories (excluding 'Favorites') in the GI
 
 ## Before and After
 
-**Without HideGifCategories** (`screenshot-2.png`):
+**Without HideGifCategories**:
 
 ![Before using HideGifCategories](./screenshot-2.png)
 
-**With HideGifCategories** (`screenshot-1.png`):
+**With HideGifCategories**:
 
 ![After using HideGifCategories](./screenshot-1.png)
 
