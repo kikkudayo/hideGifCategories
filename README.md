@@ -1,2 +1,2 @@
 # hideGifCategories
-Vencord plugin for Discord that hides GIF categories (excluding 'Favorites') in the GIF picker tab.
+A plugin for Vencord that hides GIF categories (excluding 'Favorites') in the GIF picker tab.
